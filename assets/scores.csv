@@ -1,0 +1,8 @@
+id,base,additions,deductions,cap,expected,actual
+net-first,19,2,3,20,18,
+at-cap,19,4,3,20,20,
+over-cap,19,10,3,20,20,
+negative,0,0,3,20,-3,
+decimal,19.19,2.01,3.21,20,17.99,
+zero,0,0,0,20,0,
+custom-cap,0,48,0,40,40,

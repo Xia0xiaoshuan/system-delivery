@@ -1,0 +1,4 @@
+interface:
+  display_name: "业务系统开发、试测与交付"
+  short_description: "沿综测的申报、计分和归档流程，组织业务系统开发、师生试测、故障复盘与上线验收"
+  default_prompt: "使用 $system-delivery 核对当前版本，按本次目标执行开发或验收，给出证据、风险与下一步。"
